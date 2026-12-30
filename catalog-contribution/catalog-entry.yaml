@@ -1,0 +1,9 @@
+# Proposed entry for kunchenguid/axi catalog.yaml (do NOT open PR yet)
+- name: openseo-axi
+  repo: brycehamrick/openseo-axi
+  npm: openseo-axi
+  description: "AXI-compliant CLI wrapper for OpenSEO MCP — keyword research, SERPs, backlinks, audits, rank tracking, AI visibility, GSC/GA4, local SEO, and reports."
+  category: seo
+  install: "npm install -g openseo-axi"
+  skill: "npx -y skills@latest add brycehamrick/openseo-axi --skill openseo-axi -g"
+  auth: "OPENSEO_API_KEY (oseo_*) for hosted/password mode, OPENSEO_NO_AUTH=1 for local_noauth, optional CF_ACCESS_CLIENT_ID/SECRET"

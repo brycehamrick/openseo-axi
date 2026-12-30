@@ -1,0 +1,60 @@
+{
+  "name": "openseo-axi",
+  "version": "0.1.0",
+  "description": "AXI-compliant CLI wrapper for the OpenSEO MCP server — keyword research, SERPs, backlinks, audits, rank tracking, AI visibility, GSC/GA4, and local SEO with TOON output compression.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Bryce Hamrick",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brycehamrick/openseo-axi.git"
+  },
+  "homepage": "https://github.com/brycehamrick/openseo-axi#readme",
+  "bugs": {
+    "url": "https://github.com/brycehamrick/openseo-axi/issues"
+  },
+  "bin": {
+    "openseo-axi": "bin/openseo-axi.js"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "skill:check": "node scripts/check-skill.mjs",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "axi-sdk-js": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.7.0"
+  },
+  "keywords": [
+    "axi",
+    "openseo",
+    "seo",
+    "mcp",
+    "toon",
+    "keyword-research",
+    "serp",
+    "backlinks",
+    "rank-tracking",
+    "ai-visibility",
+    "cli",
+    "agent"
+  ]
+}
